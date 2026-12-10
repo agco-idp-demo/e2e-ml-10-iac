@@ -24,7 +24,7 @@ service_accounts = [
     allow_self_act_as               = true
     github_wif_repositories         = ["agco-idp-demo/e2e-ml-10-app"]
     github_wif_allowed_environments = ["test"]
-    impersonators                   = ["group:grp-agco-gcp-e2e-ml-test-architects@agcocorp.com"]
+    impersonators                   = []
     permissions = [
       "roles/aiplatform.user",
       "roles/storage.objectAdmin",
