@@ -20,7 +20,7 @@ inputs:
   working_directory:
     description: Terraform working directory
     required: false
-    default: environments/test
+    default: environments/staging
   allow_missing_lockfile:
     description: Omit -lockfile=readonly when running from an ephemeral destroy stub
     required: false

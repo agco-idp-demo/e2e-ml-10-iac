@@ -11,6 +11,7 @@ metadata:
     agco.com/brand-alignment: "fendt"
     agco.com/gcp-project-id: "prj-t-e2e-ml-10-1485"
     agco.com/gcp-project-id-test: "prj-t-e2e-ml-10-1485"
+    agco.com/gcp-project-id-staging: prj-s-e2e-ml-10-403f
 spec:
   owner: "user:default/guest"
 ---
@@ -28,6 +29,6 @@ metadata:
     - "ml-modeling"
 spec:
   type: infrastructure
-  lifecycle: experimental
+  lifecycle: staging
   owner: "user:default/guest"
   system: "e2e-ml-10"
